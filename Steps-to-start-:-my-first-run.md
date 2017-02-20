@@ -17,7 +17,7 @@ You can start recording by clicking the big red button on the bottom left of the
 * Take CARD-A, copy the content to the PC by using card reader (there is another way, yes)
 * After checking the good copy, format Card-A and put it back in the camera, ready for next shoot.
 
-##Stiching
+##Stitching
 * go to Tool / Wonderstich
 * select the folder where the videos recorded are
 * select the same directory to output png and video stitched (it is just a test)
