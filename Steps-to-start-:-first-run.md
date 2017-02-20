@@ -17,4 +17,16 @@ You can start recording by clicking the big red button on the bottom left of the
 * Take CARD-A, copy the content to the PC by using card reader (there is another way, yes)
 * After checking the good copy, format Card-A and put it back in the camera, ready for next shoot.
 
+##Stiching
+* go to Tool / Wonderstich
+* select the folder where the videos recorded are
+* select the same directory to output png and video stitched (it is just a test)
+* enter the serial number written at the bottom of your camera
+* start stitching
+
+The software created a folder named "pano" : you will find the video stitched frame by frame.
+Because you are curious, while the stitching occurs, you can preview some stitched picture... Looks not bad ;-)
+While stitching, you can have a drink : it is now (20 of feb 2017) very slow : 1,3 second per frame...
+
+
 
