@@ -32,5 +32,5 @@ Here's one of the first frame stitched in 1080.
 
 ![](https://github.com/fredericpierron/Z-Cam-S1/blob/master/000059pano.png)
 
-Yes, I know it is not the best the camera can: it is just a test!
+Yes, I know it is not the best the camera can: it is just a test! But as I already use a rig with GoPro Hero 4 X 6 on a Freedom360, I can see the stitching is quite good. It seems there is no parallax effect (despite the ugly underlighted  scene).
 
