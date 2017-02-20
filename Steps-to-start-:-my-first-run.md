@@ -28,5 +28,9 @@ The software created a folder named "pano" : you will find the video stitched fr
 Because you are curious, while the stitching occurs, you can preview some stitched picture... Looks not bad ;-)
 While stitching, you can have a drink : it is now (20 of feb 2017) very slow : 1,3 second per frame...
 
+Here's one of the first frame stitched in 1080.
 
+![](https://github.com/fredericpierron/Z-Cam-S1/blob/master/000059pano.png)
+
+Yes, I know it is not the best the camera can: it is just a test!
 
