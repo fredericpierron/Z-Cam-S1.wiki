@@ -1,0 +1,12 @@
+This is the very first time, ho! 
+
+* Put newly formatted SD CARDS (name them CARD01, or CARD-A, B, C, D)
+* Connect the camera to the electric supplier
+* Connect the camera to the ethernet card, directly, no router
+* Launch the software Z Cam Controller
+* If nothing is discovered by the software, go the Windows Preferences and deactivate/reactivate your ethernet connection. This is the fastest way to reset an ethernet slot.
+
+The software will detect the 4 cameras. All the led on the camera should be green.
+
+You can start recording by clicking the big red button on the bottom left of the software or just push the record button of your camera.
+
