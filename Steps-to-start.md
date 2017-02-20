@@ -12,3 +12,9 @@ You can start recording by clicking the big red button on the bottom left of the
 
 **Do not forget to remove the protection on each lenses of the camera, otherwise the video would not be so nice...**
 
+* Stop the recording.
+* Switch off the camera
+* Take CARD-A, copy the content to the PC by using card reader (there is another way, yes)
+* After checking the good copy, format Card-A and put it back in the camera, ready for next shoot.
+
+
