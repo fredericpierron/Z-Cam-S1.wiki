@@ -10,3 +10,5 @@ The software will detect the 4 cameras. All the led on the camera should be gree
 
 You can start recording by clicking the big red button on the bottom left of the software or just push the record button of your camera.
 
+**Do not forget to remove the protection on each lenses of the camera, otherwise the video would not be so nice...**
+
