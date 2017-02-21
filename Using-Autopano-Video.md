@@ -9,7 +9,7 @@ You can find it here : [in the Z-CAM Facebook Group](https://www.facebook.com/gr
 
 You can get all the informations here, at [Kolor Website](http://www.kolor.com/wiki-en/action/view/Autopano_Video_-_Stitching).
 
-To sum up the process, you just have to put the xml file in one the following location, depending the version you are using and you PC configuration.
+To sum up the process, you just have to put the xml file in one the following location, depending the version you are using and your PC configuration.
 
 - <DataLocation>/AutopanoVideo<version>/Kolor/Presets/Cameras/, where <DataLocation> is a folder depending on your system.
 - <DataLocation>/AutopanoVideo<version>//User/Presets/Cameras/, where <DataLocation> is a folder depending on your system.
