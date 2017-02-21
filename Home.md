@@ -3,4 +3,6 @@ This wiki is made to gather informations about the use and programming way of Z-
 
 Feel free to add, modify content.
 
+**Check the menu on the right side**
+
 
