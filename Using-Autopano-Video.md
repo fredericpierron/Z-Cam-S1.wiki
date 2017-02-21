@@ -13,5 +13,9 @@ To sum up the process, you just have to put the xml file in one the following lo
 
 - <DataLocation>/AutopanoVideo<version>/Kolor/Presets/Cameras/, where <DataLocation> is a folder depending on your system.
 - <DataLocation>/AutopanoVideo<version>//User/Presets/Cameras/, where <DataLocation> is a folder depending on your system.
-- You can also find this folder from Autopano Video > Edit > Settings > Data Folder and clicking on the folder icon.
+
+You can also find this folder from Autopano Video > Edit > Settings > Data Folder and clicking on the folder icon. This is the best way to find the right folder if you are using multiple versions of Kolor Autopano Video (stable and beta...).
+
+**You will have to restart your software.**
+
 
