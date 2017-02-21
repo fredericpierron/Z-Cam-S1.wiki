@@ -18,4 +18,10 @@ You can also find this folder from Autopano Video > Edit > Settings > Data Folde
 
 **You will have to restart your software.**
 
+##Settings in Autopano Video
 
+- Import your 4 video streams
+- In the Synchro tab, you should use sound and not image to sync. *This is my personal opinion*: by using image, the nearest images choosen by AVP (Autopano Video) are too far from each other. 
+- In the Assemble tab (Stitch in english?), you should now be able to choose the dedicated template, as shown on this screen capture.
+
+![](https://github.com/fredericpierron/Z-Cam-S1/blob/master/Template%20XML%20Selection.PNG)
