@@ -8,3 +8,5 @@
 * [Batteries charger](http://amzn.to/2kS0M0i)
 * [Batteries x 4](http://amzn.to/2mfFICl)
 * [Some user guidelines](https://www.facebook.com/ZCAMS1/posts/246789105763749?hc_location=ufi)
+
+* [add meta datas to video to be recognize as a 360 video by youtube and Facebook here](https://support.google.com/youtube/answer/6178631)
