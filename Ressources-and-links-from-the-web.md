@@ -1,8 +1,12 @@
 #Ressources from the web
 
+##Official pages
+* [Link to Wonderlive, the realtime streaming 360 video software](http://www.z-cam.com/wonderlive)
 * [Z Cam S1 Indigogo page](https://www.indiegogo.com/projects/z-cam-s1-professional-vr-camera#/)
 * [Z Cam S1 Facebook Group](https://www.facebook.com/ZCAMS1/)
 * [Kinson Loo’s YouTube Channel](https://www.youtube.com/channel/UCr1_WMR-wLEiT7bAGBidmIQ)
+
+##Great ressources
 * [Quick DIY guide to add integrated wireless to your S1](https://www.facebook.com/groups/360.video.professionals/permalink/1882729505290627/)
 * [Recommended SD Cards](http://amzn.to/2kEUKVM)
 * [Batteries charger](http://amzn.to/2kS0M0i)
