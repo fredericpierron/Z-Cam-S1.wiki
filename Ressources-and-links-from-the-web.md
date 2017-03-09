@@ -2,6 +2,7 @@
 
 ##Official pages
 * [Link to Wonderlive, the realtime streaming 360 video software](http://www.z-cam.com/wonderlive)
+* [Link to Wonderstitch, the official stitching software](http://www.z-cam.com/wonderstitch)
 * [Z Cam S1 Indigogo page](https://www.indiegogo.com/projects/z-cam-s1-professional-vr-camera#/)
 * [Z Cam S1 Facebook Group](https://www.facebook.com/ZCAMS1/)
 * [Kinson Loo’s YouTube Channel](https://www.youtube.com/channel/UCr1_WMR-wLEiT7bAGBidmIQ)
