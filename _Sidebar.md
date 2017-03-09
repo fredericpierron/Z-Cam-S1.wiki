@@ -1,5 +1,7 @@
 * [My First run](https://github.com/fredericpierron/Z-Cam-S1/wiki/Steps-to-start-:-my-first-run)
+
 * [Using Wonderstitch](https://github.com/fredericpierron/Z-Cam-S1/wiki/Using-Wonderstitch)
+
 ***
 [From the web](https://github.com/fredericpierron/Z-Cam-S1/wiki/Ressources-and-links-from-the-web)
 ***
